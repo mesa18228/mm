@@ -1,0 +1,6 @@
+{
+  "name": "Fieldwork",
+  "description": "A clean workspace with left sidebar navigation and a focused Home overview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
